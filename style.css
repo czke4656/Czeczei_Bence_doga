@@ -6,14 +6,17 @@ header {
 nav {
     grid-area: n;
     background-color: green;
+    margin: 1mm;
     padding: 2mm;
     height: 1cm;
+    border-radius: 2mm;
 }
 
 a {
     text-decoration: none;
     color: white;
     margin: 1cm;
+    grid-area: a;
 }
 
 article {
@@ -103,8 +106,5 @@ p {
 @media screen and (max-width: 580px){
     article {
         grid-template-columns: 1fr;
-    }
-    nav {
-        margin: 2mm;
     }
 }

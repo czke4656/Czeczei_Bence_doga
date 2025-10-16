@@ -6,6 +6,7 @@ header {
 nav {
     grid-area: n;
     background-color: green;
+    padding: 2mm;
 }
 
 a {
@@ -18,19 +19,30 @@ article {
     grid-area: ar;
     display: grid;
     grid-template-columns: 1fr 1fr;
+    margin: 5mm;
+    
+}
+
+section {
+    margin: 5mm;
+    border: solid;
+    border-color: rgb(150, 149, 149);;
 }
 
 aside {
     grid-area: as;
-    
+    max-width: 7cm;
+    margin: 5mm;
 }
 
 footer {
     grid-area: f;
     text-align: center;
+    color: green;
 }
 
 main {
+    margin: auto;
     max-width: 30cm;
     background-color: white;
     display: grid;
@@ -44,8 +56,37 @@ main {
 
 img {
     max-width: 100%;
+    border: solid;
+    border-color: rgb(150, 149, 149);
 }
 
 body {
     background-color: moccasin;
+}
+
+h2 {
+    color: green;
+    background-color: rgb(202, 202, 202);
+    margin: auto;
+    padding: 2mm;
+}
+
+@media screen and (max-width: 780px) {
+    main {
+        grid-template-areas:  
+            "h"
+            "n"
+            "ar"
+            "as"
+            "f"
+            ;
+        grid-template-rows: 2fr;
+    }
+}
+
+@media screen and (max-width: 500px){
+    section {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
 }

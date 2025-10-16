@@ -7,12 +7,13 @@ nav {
     grid-area: n;
     background-color: green;
     padding: 2mm;
+    height: 1cm;
 }
 
 a {
     text-decoration: none;
     color: white;
-    margin: 2cm;
+    margin: 1cm;
 }
 
 article {
@@ -26,7 +27,9 @@ article {
 section {
     margin: 5mm;
     border: solid;
-    border-color: rgb(150, 149, 149);;
+    border-color: rgb(150, 149, 149);
+    border-radius: 2mm;
+    
 }
 
 aside {
@@ -55,9 +58,10 @@ main {
 }
 
 img {
-    max-width: 100%;
+    width: 100%;
     border: solid;
     border-color: rgb(150, 149, 149);
+    border-radius: 2mm;
 }
 
 body {
@@ -69,6 +73,14 @@ h2 {
     background-color: rgb(202, 202, 202);
     margin: auto;
     padding: 2mm;
+    border: solid;
+    border-color: rgb(150, 149, 149);
+    border-radius: 1mm;
+}
+
+p {
+    text-align: justify;
+    padding: 3mm;
 }
 
 @media screen and (max-width: 780px) {
@@ -80,13 +92,19 @@ h2 {
             "as"
             "f"
             ;
-        grid-template-rows: 2fr;
+        grid-template-rows: 3fr;
     }
+    aside {
+        max-width: 20cm;
+        margin: 5mm;
+    }   
 }
 
-@media screen and (max-width: 500px){
-    section {
-        display: grid;
+@media screen and (max-width: 580px){
+    article {
         grid-template-columns: 1fr;
+    }
+    nav {
+        margin: 2mm;
     }
 }
